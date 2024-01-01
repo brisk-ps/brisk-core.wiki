@@ -1,9 +1,0 @@
-# * side bar
-
-***
-
-# * side bar
-
-***
-
-# * side bar
